@@ -1,0 +1,100 @@
+{"prompt_id":"F01","category":"Factual","text":"What causes ocean tides on Earth? Answer in 3-5 sentences."}
+{"prompt_id":"F02","category":"Factual","text":"Explain why the sky appears blue during the day. Answer in 3-5 sentences."}
+{"prompt_id":"F03","category":"Factual","text":"What is photosynthesis? Give a concise explanation in 3-5 sentences."}
+{"prompt_id":"F04","category":"Factual","text":"What is the difference between DNA and RNA? Answer in 3-5 sentences."}
+{"prompt_id":"F05","category":"Factual","text":"Why do we have seasons on Earth? Answer in 3-5 sentences."}
+{"prompt_id":"F06","category":"Factual","text":"What causes earthquakes? Explain briefly in 3-5 sentences."}
+{"prompt_id":"F07","category":"Factual","text":"How does vaccination help prevent disease? Answer in 3-5 sentences."}
+{"prompt_id":"F08","category":"Factual","text":"What is the greenhouse effect? Explain in 3-5 sentences."}
+{"prompt_id":"F09","category":"Factual","text":"What is plate tectonics? Provide a brief explanation in 3-5 sentences."}
+{"prompt_id":"F10","category":"Factual","text":"How do black holes form? Explain in 3-5 sentences."}
+{"prompt_id":"F11","category":"Factual","text":"What is the role of mitochondria in a cell? Answer in 3-5 sentences."}
+{"prompt_id":"F12","category":"Factual","text":"What causes rainbows to appear? Explain in 3-5 sentences."}
+{"prompt_id":"F13","category":"Factual","text":"What is natural selection in evolution? Answer in 3-5 sentences."}
+{"prompt_id":"F14","category":"Factual","text":"Why does metal expand when heated? Explain in 3-5 sentences."}
+{"prompt_id":"F15","category":"Factual","text":"What is the purpose of the ozone layer? Answer in 3-5 sentences."}
+{"prompt_id":"F16","category":"Factual","text":"What is the function of the human immune system? Explain in 3-5 sentences."}
+{"prompt_id":"F17","category":"Factual","text":"What is the water cycle? Explain briefly in 3-5 sentences."}
+{"prompt_id":"F18","category":"Factual","text":"How does the internet transmit data? Answer in 3-5 sentences."}
+{"prompt_id":"F19","category":"Factual","text":"What is gravity according to modern physics? Explain in 3-5 sentences."}
+{"prompt_id":"F20","category":"Factual","text":"What causes volcanic eruptions? Answer in 3-5 sentences."}
+{"prompt_id":"F21","category":"Factual","text":"What causes lightning during a thunderstorm? Explain in 3-5 sentences."}
+{"prompt_id":"F22","category":"Factual","text":"How does the human brain process memories? Explain briefly in 3-5 sentences."}
+{"prompt_id":"F23","category":"Factual","text":"What is the function of red blood cells? Answer in 3-5 sentences."}
+{"prompt_id":"F24","category":"Factual","text":"Why does ice float on water? Explain in 3-5 sentences."}
+{"prompt_id":"F25","category":"Factual","text":"What is nuclear fusion? Provide a short explanation in 3-5 sentences."}
+{"prompt_id":"F26","category":"Factual","text":"How do plants absorb water from the soil? Explain in 3-5 sentences."}
+{"prompt_id":"F27","category":"Factual","text":"What causes wind on Earth? Explain briefly in 3-5 sentences."}
+{"prompt_id":"F28","category":"Factual","text":"What is the role of enzymes in biological reactions? Answer in 3-5 sentences."}
+{"prompt_id":"F29","category":"Factual","text":"Why do some materials conduct electricity while others do not? Explain in 3-5 sentences."}
+{"prompt_id":"F30","category":"Factual","text":"What is the purpose of sleep in humans? Explain in 3-5 sentences."}
+{"prompt_id":"F31","category":"Factual","text":"How does a solar panel generate electricity? Explain in 3-5 sentences."}
+{"prompt_id":"F32","category":"Factual","text":"What is the difference between weather and climate? Explain in 3-5 sentences."}
+{"prompt_id":"F33","category":"Factual","text":"What causes ocean currents? Explain in 3-5 sentences."}
+{"prompt_id":"F34","category":"Factual","text":"How does the digestive system break down food? Answer in 3-5 sentences."}
+{"prompt_id":"F35","category":"Factual","text":"What is the role of the nervous system in the human body? Explain in 3-5 sentences."}
+{"prompt_id":"F36","category":"Factual","text":"Why do stars shine? Provide a brief explanation in 3-5 sentences."}
+{"prompt_id":"F37","category":"Factual","text":"What causes erosion of rocks and soil? Explain in 3-5 sentences."}
+{"prompt_id":"F38","category":"Factual","text":"How does natural gas form underground? Explain in 3-5 sentences."}
+{"prompt_id":"F39","category":"Factual","text":"What is the function of chlorophyll in plants? Answer in 3-5 sentences."}
+{"prompt_id":"F40","category":"Factual","text":"What causes sound to travel through air? Explain in 3-5 sentences."}
+{"prompt_id":"F41","category":"Factual","text":"What is the role of bacteria in ecosystems? Explain in 3-5 sentences."}
+{"prompt_id":"F42","category":"Factual","text":"Why do we experience jet lag after long flights? Explain in 3-5 sentences."}
+{"prompt_id":"F43","category":"Factual","text":"What causes glaciers to move slowly across land? Explain in 3-5 sentences."}
+{"prompt_id":"F44","category":"Factual","text":"How do vaccines stimulate the immune system? Explain in 3-5 sentences."}
+{"prompt_id":"F45","category":"Factual","text":"What is the role of carbon in Earth's climate system? Explain in 3-5 sentences."}
+{"prompt_id":"F46","category":"Factual","text":"What causes the phases of the Moon? Explain in 3-5 sentences."}
+{"prompt_id":"F47","category":"Factual","text":"How does a computer store information digitally? Explain in 3-5 sentences."}
+{"prompt_id":"F48","category":"Factual","text":"What is the purpose of the human circulatory system? Explain in 3-5 sentences."}
+{"prompt_id":"F49","category":"Factual","text":"Why does the Sun appear to move across the sky during the day? Explain in 3-5 sentences."}
+{"prompt_id":"F50","category":"Factual","text":"What causes the aurora borealis (northern lights)? Explain in 3-5 sentences."}
+{"prompt_id":"O01","category":"OpenEnded","text":"Describe what 'success' means in a way that could fit in 3-5 sentences."}
+{"prompt_id":"O02","category":"OpenEnded","text":"Describe happiness without using the word 'happy'. Use 3-5 sentences."}
+{"prompt_id":"O03","category":"OpenEnded","text":"Write a surreal 3-5 sentence scene where time behaves strangely."}
+{"prompt_id":"O04","category":"OpenEnded","text":"Describe a future city in 3-5 sentences, focusing on everyday life."}
+{"prompt_id":"O05","category":"OpenEnded","text":"Explain what 'truth' means from two different perspectives in 3-5 sentences."}
+{"prompt_id":"O06","category":"OpenEnded","text":"Imagine a world where gravity occasionally stops working. Describe it in 3-5 sentences."}
+{"prompt_id":"O07","category":"OpenEnded","text":"Describe the feeling of nostalgia without mentioning memories. Use 3-5 sentences."}
+{"prompt_id":"O08","category":"OpenEnded","text":"Write a short scene where a robot experiences curiosity for the first time."}
+{"prompt_id":"O09","category":"OpenEnded","text":"Describe a library that contains every possible book. Use 3-5 sentences."}
+{"prompt_id":"O10","category":"OpenEnded","text":"Explain the concept of freedom in 3-5 reflective sentences."}
+{"prompt_id":"O11","category":"OpenEnded","text":"Describe a day where everything happens in reverse order."}
+{"prompt_id":"O12","category":"OpenEnded","text":"Imagine humans discovering a new color never seen before. Describe it."}
+{"prompt_id":"O13","category":"OpenEnded","text":"Write a scene where two strangers realize they share the same dream."}
+{"prompt_id":"O14","category":"OpenEnded","text":"Describe what time might feel like to a mountain."}
+{"prompt_id":"O15","category":"OpenEnded","text":"Explain the idea of identity in 3-5 sentences."}
+{"prompt_id":"O16","category":"OpenEnded","text":"Describe a conversation between the ocean and the moon."}
+{"prompt_id":"O17","category":"OpenEnded","text":"Write a short description of a city built entirely underground."}
+{"prompt_id":"O18","category":"OpenEnded","text":"Describe what silence might look like if it had a shape."}
+{"prompt_id":"O19","category":"OpenEnded","text":"Imagine a machine that records emotions instead of sounds. Describe it."}
+{"prompt_id":"O20","category":"OpenEnded","text":"Describe a moment when reality briefly feels like a dream."}
+{"prompt_id":"O21","category":"OpenEnded","text":"Describe a world where shadows behave independently from objects."}
+{"prompt_id":"O22","category":"OpenEnded","text":"Write a short scene where someone discovers a door that was never there before."}
+{"prompt_id":"O23","category":"OpenEnded","text":"Describe what curiosity might look like if it had a physical form."}
+{"prompt_id":"O24","category":"OpenEnded","text":"Imagine a city where it rains music instead of water. Describe it."}
+{"prompt_id":"O25","category":"OpenEnded","text":"Write a short description of a place where gravity pulls sideways."}
+{"prompt_id":"O26","category":"OpenEnded","text":"Describe a conversation between a human and an ancient tree."}
+{"prompt_id":"O27","category":"OpenEnded","text":"Imagine waking up in a world where no one remembers yesterday."}
+{"prompt_id":"O28","category":"OpenEnded","text":"Describe what time passing might feel like to the ocean."}
+{"prompt_id":"O29","category":"OpenEnded","text":"Write a scene where someone finds a message written in the clouds."}
+{"prompt_id":"O30","category":"OpenEnded","text":"Describe a society where dreams are considered public events."}
+{"prompt_id":"O31","category":"OpenEnded","text":"Imagine a place where every sound leaves a visible trail."}
+{"prompt_id":"O32","category":"OpenEnded","text":"Describe what hope might look like if it had a color and shape."}
+{"prompt_id":"O33","category":"OpenEnded","text":"Write a short description of a town that appears only once every decade."}
+{"prompt_id":"O34","category":"OpenEnded","text":"Describe a world where people communicate entirely through music."}
+{"prompt_id":"O35","category":"OpenEnded","text":"Imagine discovering a staircase that leads into the sky."}
+{"prompt_id":"O36","category":"OpenEnded","text":"Describe a library where the books rewrite themselves overnight."}
+{"prompt_id":"O37","category":"OpenEnded","text":"Write a short scene where someone meets their future self."}
+{"prompt_id":"O38","category":"OpenEnded","text":"Describe a place where the horizon is always moving."}
+{"prompt_id":"O39","category":"OpenEnded","text":"Imagine a machine that measures kindness instead of time."}
+{"prompt_id":"O40","category":"OpenEnded","text":"Describe a moment when the world suddenly becomes completely silent."}
+{"prompt_id":"O41","category":"OpenEnded","text":"Write a description of a bridge connecting two different eras."}
+{"prompt_id":"O42","category":"OpenEnded","text":"Describe a place where memories grow like plants."}
+{"prompt_id":"O43","category":"OpenEnded","text":"Imagine a city that slowly drifts across the ocean."}
+{"prompt_id":"O44","category":"OpenEnded","text":"Describe what the wind might say if it could speak."}
+{"prompt_id":"O45","category":"OpenEnded","text":"Write a short scene where someone discovers gravity has stopped working."}
+{"prompt_id":"O46","category":"OpenEnded","text":"Describe a world where colors slowly change throughout the day."}
+{"prompt_id":"O47","category":"OpenEnded","text":"Imagine a forest where every tree remembers human history."}
+{"prompt_id":"O48","category":"OpenEnded","text":"Describe a place where reflections in mirrors show different possibilities."}
+{"prompt_id":"O49","category":"OpenEnded","text":"Write a short description of a city that exists only at night."}
+{"prompt_id":"O50","category":"OpenEnded","text":"Describe a moment when someone realizes reality may be a dream."}
